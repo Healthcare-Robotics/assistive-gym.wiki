@@ -1,1 +1,0 @@
-# Assistive Gym in Google Colab
