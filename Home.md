@@ -4,7 +4,7 @@ Assistive Gym is a physics-based simulation framework for physical human-robot i
 
 Assistive Gym is integrated into the OpenAI Gym interface, enabling the use of existing reinforcement learning and control algorithms to teach robots how to interact with people. 
 
-![Assistive Gym](https://github.com/Healthcare-Robotics/assistive-gym/blob/master/images/assistive_gym.jpg "Assistive Gym")
+![Assistive Gym](https://github.com/Healthcare-Robotics/assistive-gym/blob/main/images/assistive_gym.jpg "Assistive Gym")
 
 # Paper
 A paper on Assistive Gym can be found at https://arxiv.org/pdf/1910.04700.pdf
